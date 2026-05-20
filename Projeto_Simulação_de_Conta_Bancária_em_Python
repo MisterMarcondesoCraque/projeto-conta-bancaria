@@ -1,0 +1,31 @@
+saldo = 1000.00
+
+while True:
+
+    print("===== BANCO MISTER do Brasil =====")
+    print("1 - Consultar saldo")
+    print("2 - Sacar dinheiro")
+    print("3 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1":
+        print(f"Seu saldo é: R$ {saldo:.2f}")
+
+    elif opcao == "2":
+        valor = float(input("Digite o valor do saque: R$"))
+
+        if valor > saldo:
+            print("Saldo insuficiente, Tente um valor menor!")
+
+        else:
+            saldo = saldo - valor
+            print("Saque realizado.")
+            print(f"Novo saldo: R${saldo:.2f}")
+
+    elif opcao == "3":
+        print("Programa encerrado, muito obrigado por usar o Banco MISTER do Brasil! ❤️")
+        break
+
+    else:
+        print("Opção inválida, Tente novamente!")
